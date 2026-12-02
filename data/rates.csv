@@ -1,0 +1,32 @@
+country,standard,reduced,super_reduced,parking,note
+AT,20,10|13,4.9,,Excludes the 19 rate of Jungholz and Mittelberg
+BE,21,6|12,,12,
+BG,20,9,,,
+CY,19,5|9,3,,
+CZ,21,12,,,
+DE,19,7,,,
+DK,25,,,,No reduced rates
+EE,24,9|13,,,
+EL,24,6|13,4,13,Excludes the lower rates of some Aegean islands
+ES,21,10,4,,Mainland and Balearic Islands; Canary Islands (IGIC) and Ceuta and Melilla are outside the EU VAT area
+FI,25.5,10|13.5,,,Excludes Aland
+FR,20,5.5|10,2.1,,Mainland only; Corsica and overseas departments have other rates
+HR,25,5|13,,,
+HU,27,5|18,,,
+IE,23,9|13.5,,,
+IT,22,5|10,4,,
+LT,21,5|12,,,
+LU,17,8|14,3,14,
+LV,21,5|12,,,
+MT,18,5|7,,12,
+NL,21,9,,,
+PL,23,5|8,,,
+PT,23,6|13,,13,Mainland only; Madeira and the Azores have lower rates
+RO,21,11,,,
+SE,25,6|12,,,
+SI,22,5|9.5,,,
+SK,23,5|19,,,
+XI,20,5,,,Northern Ireland follows the UK rates (HMRC)
+GB,20,5,,,Zero rate (0) applies to most food and children's clothes
+CH,8.1,2.6|3.8,,,3.8 is the special rate for accommodation
+NO,25,15|12|11.11,,,15 food; 12 passenger transport and accommodation and culture; 11.11 raw fish
