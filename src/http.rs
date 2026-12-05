@@ -9,6 +9,9 @@ fn install_tls_provider() {
 
     INSTALL.call_once(|| {
         if rustls::crypto::CryptoProvider::get_default().is_none() {
+            // rustls deprecates the ring provider (no post-quantum key exchange), but the
+            // alternative compiles aws-lc's C sources, which laravel-rust avoids too.
+            #[allow(deprecated)]
             let _ = rustls::crypto::ring::default_provider().install_default();
         }
     });
