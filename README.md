@@ -8,7 +8,7 @@ version date, exact decimal calculations and a reverse charge helper. It is the 
 [`mpociot/vat-calculator`](https://github.com/mpociot/vat-calculator),
 [`ibericode/vat`](https://github.com/ibericode/vat) and [`dragonbe/vies`](https://github.com/DragonBe/vies).
 
-> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x and 0.2.x) is pre-1.0 and its API may change. All framework code lives in
+> **Beta notice.** Laravel Rust (`laravel-rust` 0.1.x to 0.3.x) is pre-1.0 and its API may change. All framework code lives in
 > the `integration` module behind the `laravel` feature, so a framework change only touches that layer. Everything else
 > does not depend on the framework.
 
